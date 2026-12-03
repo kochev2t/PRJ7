@@ -1,0 +1,336 @@
+{
+  "addons": [
+    {
+      "slug": "alt_milk",
+      "title": "Альтернативное молоко",
+      "price_rub": 60,
+      "sort_order": 10
+    },
+    {
+      "slug": "syrup",
+      "title": "Сироп",
+      "price_rub": 40,
+      "sort_order": 20
+    },
+    {
+      "slug": "extra_shot",
+      "title": "Дополнительный эспрессо",
+      "price_rub": 50,
+      "sort_order": 30
+    }
+  ],
+  "categories": [
+    {
+      "slug": "coffee",
+      "title": "Кофе",
+      "emoji": "☕",
+      "sort_order": 10,
+      "products": [
+        {
+          "slug": "espresso",
+          "title": "Эспрессо",
+          "description": "Короткий и насыщенный. 30 мл чистого удовольствия.",
+          "price_rub": 190,
+          "sort_order": 10,
+          "addons": ["extra_shot"],
+          "variants": []
+        },
+        {
+          "slug": "americano",
+          "title": "Американо",
+          "description": "Эспрессо с горячей водой: мягко, бодро, без лишнего.",
+          "price_rub": 220,
+          "sort_order": 20,
+          "addons": ["alt_milk", "syrup", "extra_shot"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "cappuccino",
+          "title": "Капучино",
+          "description": "Бархатное молоко и плотная пенка. Наш самый популярный.",
+          "price_rub": 290,
+          "sort_order": 30,
+          "addons": ["alt_milk", "syrup", "extra_shot"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "latte",
+          "title": "Латте",
+          "description": "Мягкий кофе с большим количеством молока.",
+          "price_rub": 320,
+          "sort_order": 40,
+          "addons": ["alt_milk", "syrup", "extra_shot"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "flat-white",
+          "title": "Флэт уайт",
+          "description": "Двойной эспрессо и микропенка. Крепко и нежно одновременно.",
+          "price_rub": 310,
+          "sort_order": 50,
+          "addons": ["alt_milk", "syrup", "extra_shot"],
+          "variants": []
+        },
+        {
+          "slug": "raf-vanilla",
+          "title": "Раф ванильный",
+          "description": "Сливки, ваниль и эспрессо — тёплый десерт в стакане.",
+          "price_rub": 340,
+          "sort_order": 60,
+          "addons": ["alt_milk", "syrup", "extra_shot"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "mocha",
+          "title": "Мокка",
+          "description": "Кофе, шоколад и молоко. Сладко, но не приторно.",
+          "price_rub": 350,
+          "sort_order": 70,
+          "addons": ["alt_milk", "syrup", "extra_shot"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "cold-brew",
+          "title": "Колд брю",
+          "description": "Холодный кофе, настоянный 12 часов. Яркий и освежающий.",
+          "price_rub": 330,
+          "sort_order": 80,
+          "addons": ["alt_milk", "syrup", "extra_shot"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "not-coffee",
+      "title": "Не кофе",
+      "emoji": "🍵",
+      "sort_order": 20,
+      "products": [
+        {
+          "slug": "matcha-latte",
+          "title": "Матча-латте",
+          "description": "Церемониальная матча с молоком. Мягкая горчинка и свежесть.",
+          "price_rub": 350,
+          "sort_order": 10,
+          "addons": ["alt_milk", "syrup"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "cocoa",
+          "title": "Какао",
+          "description": "Густое какао на молоке. Уютно в любую погоду.",
+          "price_rub": 280,
+          "sort_order": 20,
+          "addons": ["alt_milk", "syrup"],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "leaf-tea",
+          "title": "Чай листовой",
+          "description": "Крупнолистовой чёрный или зелёный — на ваш выбор.",
+          "price_rub": 190,
+          "sort_order": 30,
+          "addons": [],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        },
+        {
+          "slug": "homemade-lemonade",
+          "title": "Лимонад домашний",
+          "description": "Цитрус, мята и лёгкая газировка. Свежий и не сладкий.",
+          "price_rub": 260,
+          "sort_order": 40,
+          "addons": [],
+          "variants": [
+            {"title": "S 250 мл", "surcharge_rub": 0, "is_default": true},
+            {"title": "M 350 мл", "surcharge_rub": 50},
+            {"title": "L 450 мл", "surcharge_rub": 90}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bakery",
+      "title": "Выпечка",
+      "emoji": "🥐",
+      "sort_order": 30,
+      "products": [
+        {
+          "slug": "croissant",
+          "title": "Круассан классический",
+          "description": "Слоёный, хрустящий, с маслом. К кофе — идеально.",
+          "price_rub": 190,
+          "sort_order": 10,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "cinnamon-bun",
+          "title": "Синнабон",
+          "description": "Мягкая булочка с корицей и сливочной глазурью.",
+          "price_rub": 240,
+          "sort_order": 20,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "cheesecake",
+          "title": "Чизкейк",
+          "description": "Нежный творожный сыр на песочной основе.",
+          "price_rub": 320,
+          "sort_order": 30,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "brownie",
+          "title": "Брауни",
+          "description": "Плотный шоколадный брауни с орехами.",
+          "price_rub": 250,
+          "sort_order": 40,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "cannele",
+          "title": "Каннэле",
+          "description": "Французская карамельная выпечка с ромовой ноткой.",
+          "price_rub": 180,
+          "sort_order": 50,
+          "addons": [],
+          "variants": []
+        }
+      ]
+    },
+    {
+      "slug": "breakfasts",
+      "title": "Завтраки",
+      "emoji": "🍳",
+      "sort_order": 40,
+      "products": [
+        {
+          "slug": "syrniki",
+          "title": "Сырники со сметаной",
+          "description": "Тёплые сырники из фермерского творога и сметана.",
+          "price_rub": 390,
+          "sort_order": 10,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "omelette",
+          "title": "Омлет с томатами",
+          "description": "Пышный омлет, свежие томаты и зелень.",
+          "price_rub": 350,
+          "sort_order": 20,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "avocado-toast",
+          "title": "Авокадо-тост",
+          "description": "Ржаной хлеб, авокадо, яйцо пашот и семена.",
+          "price_rub": 420,
+          "sort_order": 30,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "granola",
+          "title": "Гранола с йогуртом",
+          "description": "Домашняя гранола, йогурт и сезонные ягоды.",
+          "price_rub": 310,
+          "sort_order": 40,
+          "addons": [],
+          "variants": []
+        }
+      ]
+    },
+    {
+      "slug": "beans",
+      "title": "Зёрна",
+      "emoji": "🫘",
+      "sort_order": 50,
+      "products": [
+        {
+          "slug": "espresso-blend",
+          "title": "Эспрессо-бленд, 250 г",
+          "description": "Плотный бленд для дома: шоколад, орех, карамель.",
+          "price_rub": 690,
+          "sort_order": 10,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "filter-blend",
+          "title": "Фильтр-бленд, 250 г",
+          "description": "Светлая обжарка для воронки и аэропресса.",
+          "price_rub": 750,
+          "sort_order": 20,
+          "addons": [],
+          "variants": []
+        },
+        {
+          "slug": "colombia-huila",
+          "title": "Колумбия Уила, 250 г",
+          "description": "Яркая кислотность, красные ягоды и мёд.",
+          "price_rub": 890,
+          "sort_order": 30,
+          "addons": [],
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "ZERNO10",
+      "discount_percent": 10,
+      "min_total_rub": 500,
+      "valid_until": "2027-12-31",
+      "is_active": true
+    },
+    {
+      "code": "MORNING15",
+      "discount_percent": 15,
+      "min_total_rub": 600,
+      "valid_until": "2027-12-31",
+      "is_active": true
+    }
+  ]
+}

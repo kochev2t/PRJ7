@@ -1,0 +1,6 @@
+vkbottle==4.11.0
+aiosqlite==0.22.1
+pydantic-settings==2.16.3
+tzdata==2026.6
+pytest==9.2.0
+pytest-asyncio==1.5.0
